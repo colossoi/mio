@@ -133,6 +133,7 @@ pub(crate) fn accept(listener: &net::TcpListener) -> io::Result<(net::TcpStream,
                 target_os = "vita",
                 target_os = "hermit",
                 target_os = "nto",
+                target_os = "redox",
                 target_os = "wasi",
             ))]
             syscall!(fcntl(s.as_raw_fd(), libc::F_SETFL, libc::O_NONBLOCK))?;

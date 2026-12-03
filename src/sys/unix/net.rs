@@ -23,6 +23,7 @@ pub(crate) fn new_socket(domain: libc::c_int, socket_type: libc::c_int) -> io::R
         target_os = "linux",
         target_os = "netbsd",
         target_os = "openbsd",
+        target_os = "redox",
         target_os = "solaris",
         target_os = "hermit",
         target_os = "cygwin",
